@@ -7,7 +7,7 @@
 **Frame-Modules**
 
 * [Item](https://github.com/Rikshy/ModularItemFrame/wiki/Item-Module)
-* [Crafting]()
+* [Crafting](https://github.com/Rikshy/ModularItemFrame/wiki/Crafting-Module)
 * [Nullify]()
 * [Tank]()
 * [Dropping]()
