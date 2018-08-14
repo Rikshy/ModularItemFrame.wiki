@@ -12,3 +12,4 @@ Placed Frames can be fed with different modules. Current modules and their featu
 * Quick Acces Module
 * Combined Modules
    * Vacuum + XP = XP Vacuum
+   * Dropper + Crafting = Autocraft from inventory
