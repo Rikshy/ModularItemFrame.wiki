@@ -5,8 +5,9 @@ If the frame is placed on an inventory (chest) the module will try to use items 
 
 Standard interaction:
    * if no valid recipe is set a crafting grid GUI will open. Placing blocks inside the GUI will not consume them!
-   * if there is a valid recipe, the frame will try to craft its outcome.
+   * otherwise the frame will try to craft its outcome.
+   * [SNEAK] crafts as many items as material is present (max 1 stack)
 
 Screwdriver interaction:
-   * Not-Sneaking: re-open the GUI to adjust the recipe
-   * Sneaking: Switch between modes: dis/allow player inventory crafting (only usefull if  the block is attached to an inventory)
+   * re-open the GUI to adjust the recipe
+   * [SNEAK] Switch between modes: dis/allow player inventory crafting (only usefull if  the block is attached to an inventory)
