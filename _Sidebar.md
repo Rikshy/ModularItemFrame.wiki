@@ -4,7 +4,7 @@
 * [The Frame]()
 * [Screwdriver]()
 
-**Frame-Modules**
+**Basic-Modules**
 
 * [Item](https://github.com/Rikshy/ModularItemFrame/wiki/Item-Module)
 * [Crafting](https://github.com/Rikshy/ModularItemFrame/wiki/Crafting-Module)
