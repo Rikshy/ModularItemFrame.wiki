@@ -8,7 +8,7 @@
 
 * [Item](https://github.com/Rikshy/ModularItemFrame/wiki/Item-Module)
 * [Crafting](https://github.com/Rikshy/ModularItemFrame/wiki/Crafting-Module)
-* [Nullify](https://github.com/Rikshy/ModularItemFrame/wiki/Nullify)
+* [Nullify](https://github.com/Rikshy/ModularItemFrame/wiki/Nullify-Module)
 * [Tank]()
 * [Dropping]()
 * [XP]()
