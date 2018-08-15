@@ -14,4 +14,5 @@ The module will accept any item or block except module items or the screwdriver.
    * Rotates the item in the frame. Sneaking will rotate in the other direction.
 
 **Recipe**
+
 ![](https://i.imgur.com/olKZ32N.png)
