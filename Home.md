@@ -9,7 +9,7 @@ Placed Frames can be fed with different modules. Current modules and their featu
 
 * Security upgrade
 * Barrel Module (don't want tiers on that)
-* I/O Module (programming done)
+* I/O Module **(programming done)**
 * Tank tiers?
 * Dropper Recipe will change to 2 I/O + 2 Canvas
 * Vacuum Recipe will change to 2 I/O + 2 Canvas
@@ -17,7 +17,7 @@ Placed Frames can be fed with different modules. Current modules and their featu
 * Combined Modules
    * Vacuum + XP = XP Vacuum
    * Dropper + Crafting = Autocraft from inventory
-   * Access + Nullify = Trash can (programming done)
+   * Access + Nullify = Trash can **(programming done)**
    * Vacuum + Teleport = Wireless Transport Input (restrict player)
    * Dropper + Teleport = Wireless Transport Output (restrict player)
    * Tank + I/O = Auto input/output modes
