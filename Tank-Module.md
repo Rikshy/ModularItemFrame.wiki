@@ -3,18 +3,20 @@ Imho an odd feature. A tank inside a frame. It looks quite nice tho since the li
 Be aware: removing the module or destroying the frame while liquid is still present, all content will be deleted (currently).
 
 [IMAGE]
+***
+### Details
 
-Standard Interaction:
+**Standard Interaction**:
    * With a full bucket (or other item that can output liquids on right click) in hand the frame will be filled.
    * With an empty bucket (or other item that can input liquids on right click) in hand the frame will be drained.
 
-Screwdriver interaction:
+**Screwdriver interaction**:
    * cycle through 3 modes (even more odd!)
       * None: does nothing extra
       * Input: drains attached tanks periodically
       * Output: fills attached tanks periodically
 
-Config:
+**Config**:
    * TankFrameCapacity = The Capacity of the tank module in mB [default=4000mB]
    * TankTransferRate = how many mB/s the tank transfers in input/output mode [default=100]
       * setting this to 0 will also disable mode cycling
