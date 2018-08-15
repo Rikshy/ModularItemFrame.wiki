@@ -8,8 +8,24 @@ Placed Frames can be fed with different modules. Current modules and their featu
 ## todo list
 
 * Security upgrade
-* Barrel Module
-* Quick Acces Module
+* Barrel Module (don't want tiers on that)
+* I/O Module
+* Tank tiers?
+* Dropper Recipe will change to 2 I/O + 2 Canvas
+* Vacuum Recipe will change to 2 I/O + 2 Canvas
+* XP modules will change to 2 tank + 2 canvas (so then being liquid xp) [or I/O tank]
 * Combined Modules
    * Vacuum + XP = XP Vacuum
    * Dropper + Crafting = Autocraft from inventory
+   * Access + Nullify = Trash can
+   * Vacuum + Teleport = Wireless Transport Input (restrict player)
+   * Dropper + Teleport = Wireless Transport Output (restrict player)
+   * Tank + I/O = Auto input/output modes
+   * XP + I/O = Auto input/output XP
+(that means that some of the functionality that is already there will be shifted to those more advanced modules)
+
+NEED!: new textures for all backgrounds (modules) and new textures for all item modules
+names ._.
+
+thoughts:
+will advanced modules also need an advanced frame?
