@@ -15,9 +15,9 @@ Placed Frames can be fed with different modules. Current modules and their featu
 * Vacuum Recipe will change to 2 I/O + 2 Canvas
 * XP modules will change to 2 tank + 2 canvas (so then being liquid xp) [or I/O tank]
 * Combined Modules
-   * Vacuum + XP = XP Vacuum
+   * Vacuum + XP = XP Vacuum **(programming done)**
    * Tank + Dropper = Fluid Dropper
-   * Dropper + Crafting = Autocraft from inventory
+   * Dropper + Crafting = Autocraft from inventory **(programming done)**
    * Access + Nullify = Trash can **(programming done)**
    * Vacuum + Teleport = Wireless Transport Input (no player)
    * Dropper + Teleport = Wireless Transport Output (no player)
