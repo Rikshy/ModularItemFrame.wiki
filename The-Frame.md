@@ -14,4 +14,4 @@ Below you find a table of all available Modules, and detailed information for ea
 | Nullify  | Trash can | Vacuum Teleporter |
 | Tank  | Vacuum  | XP Plus |
 | Crafting  | XP  | Fluid Dropper |
-|   |  Tank Plus  | Auto Crafting |
+| Barrel  |  Tank Plus  | Auto Crafting |
