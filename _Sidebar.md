@@ -1,7 +1,7 @@
 ### **Wiki**
 
 * [Home](https://github.com/Rikshy/ModularItemFrame/wiki)
-* [The Frame]()
+* [The Frame](https://github.com/Rikshy/ModularItemFrame/wiki/The-Frame)
 * [Screwdriver](https://github.com/Rikshy/ModularItemFrame/wiki/Screwdriver)
 
 **Basic-Modules**
