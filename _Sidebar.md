@@ -23,5 +23,5 @@
     * Auto Crafter
     * Teleporter
     * Item Teleporter
-    * XP Plus
+    * XP Vacuum
     * Fluid Dropper
