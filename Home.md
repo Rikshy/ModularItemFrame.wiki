@@ -19,8 +19,8 @@ Placed Frames can be fed with different modules. Current modules and their featu
    * Tank + Dropper = Fluid Dropper
    * Dropper + Crafting = Autocraft from inventory
    * Access + Nullify = Trash can **(programming done)**
-   * Vacuum + Teleport = Wireless Transport Input (restrict player)
-   * Dropper + Teleport = Wireless Transport Output (restrict player)
+   * Vacuum + Teleport = Wireless Transport Input (no player)
+   * Dropper + Teleport = Wireless Transport Output (no player)
    * Tank + I/O = Auto input/output modes
    * XP + I/O = Auto input/output XP
 (that means that some of the functionality that is already there will be shifted to those more advanced modules)
