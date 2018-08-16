@@ -16,6 +16,7 @@ Placed Frames can be fed with different modules. Current modules and their featu
 * XP modules will change to 2 tank + 2 canvas (so then being liquid xp) [or I/O tank]
 * Combined Modules
    * Vacuum + XP = XP Vacuum
+   * Tank + Dropper = Fluid Dropper
    * Dropper + Crafting = Autocraft from inventory
    * Access + Nullify = Trash can **(programming done)**
    * Vacuum + Teleport = Wireless Transport Input (restrict player)
