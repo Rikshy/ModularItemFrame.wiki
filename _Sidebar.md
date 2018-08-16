@@ -4,13 +4,24 @@
 * [The Frame](https://github.com/Rikshy/ModularItemFrame/wiki/The-Frame)
 * [Screwdriver](https://github.com/Rikshy/ModularItemFrame/wiki/Screwdriver)
 
-**Basic-Modules**
-
-* [Item](https://github.com/Rikshy/ModularItemFrame/wiki/Item-Module)
-* [Crafting](https://github.com/Rikshy/ModularItemFrame/wiki/Crafting-Module)
-* [Nullify](https://github.com/Rikshy/ModularItemFrame/wiki/Nullify-Module)
-* [Tank](https://github.com/Rikshy/ModularItemFrame/wiki/Tank-Module)
-* [Dropping]()
-* [XP]()
-* [Teleport]()
-* [Vacuum]()
+**Modules**
+  * Tier 1
+    * [Item](https://github.com/Rikshy/ModularItemFrame/wiki/Item-Module)
+    * [Crafting](https://github.com/Rikshy/ModularItemFrame/wiki/Crafting-Module)
+    * IO
+    * [Nullify](https://github.com/Rikshy/ModularItemFrame/wiki/Nullify-Module)
+    * [Tank](https://github.com/Rikshy/ModularItemFrame/wiki/Tank-Module)
+    * Barrel
+  * Tier 2
+    * Crafting Plus
+    * Dropping
+    * XP
+    * Vacuum
+    * Trash can
+    * Tank Plus
+  * Tier 3
+    * Auto Crafter
+    * Teleporter
+    * Item Teleporter
+    * XP Plus
+    * Fluid Dropper
