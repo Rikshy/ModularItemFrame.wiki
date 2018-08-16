@@ -1,4 +1,4 @@
-All player interactions are right click interactions unless states otherwise (like [SNEAK] [LEFT])
+All player interactions are right click interactions unless states otherwise (like [SNEAK] and/or [LEFT])
 
 ***
 
