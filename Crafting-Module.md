@@ -12,3 +12,11 @@ If the frame is placed on an inventory (chest) the module will try to use items 
 
 **Screwdriver interaction**:
    * re-open the GUI to adjust the recipe
+
+**Attached Interaction**:
+
+**Config**
+
+**Recipe**
+
+[image]
