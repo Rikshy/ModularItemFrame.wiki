@@ -16,7 +16,7 @@
     * [Crafting Plus](https://github.com/Rikshy/ModularItemFrame/wiki/Crafting-Plus-Module)
     * [Dropping](https://github.com/Rikshy/ModularItemFrame/wiki/Dropper-Module)
     * [XP](https://github.com/Rikshy/ModularItemFrame/wiki/XP-Module)
-    * Vacuum
+    * [Vacuum](https://github.com/Rikshy/ModularItemFrame/wiki/Vacuum-Module)
     * Trash can
     * Tank Plus
   * Tier 3
