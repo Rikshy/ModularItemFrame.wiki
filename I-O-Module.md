@@ -1,5 +1,6 @@
-The I/O module allows simple inventory acces without the need to open its GUI. You could say it turns the inventory into a barrel of some sort.  
-This module is also required for other modules as a crafting component.
+The I/O module allows simple inventory acces without the need to open its GUI. You could say it turns the inventory into a barrel of some sort. The next item to be taken out is rendered on the frame.  
+This module is also required for other modules as a crafting component.  
+
 
 [IMAGE/Gif/Video showing the module and maybe it's features]
 
