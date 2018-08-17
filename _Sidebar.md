@@ -14,7 +14,7 @@
     * Barrel
   * Tier 2
     * Crafting Plus
-    * Dropping
+    * [Dropping](https://github.com/Rikshy/ModularItemFrame/wiki/Dropper-Module)
     * XP
     * Vacuum
     * Trash can
