@@ -12,4 +12,3 @@ If the frame is placed on an inventory (chest) the module will try to use items 
 
 **Screwdriver interaction**:
    * re-open the GUI to adjust the recipe
-   * [SNEAK] Switch between modes: dis/allow player inventory crafting (only usefull if  the block is attached to an inventory)
