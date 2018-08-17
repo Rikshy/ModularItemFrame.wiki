@@ -13,7 +13,7 @@
     * [Tank](https://github.com/Rikshy/ModularItemFrame/wiki/Tank-Module)
     * Barrel
   * Tier 2
-    * Crafting Plus
+    * [Crafting Plus](https://github.com/Rikshy/ModularItemFrame/wiki/Crafting-Plus-Module)
     * [Dropping](https://github.com/Rikshy/ModularItemFrame/wiki/Dropper-Module)
     * XP
     * Vacuum
