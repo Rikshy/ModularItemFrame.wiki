@@ -7,6 +7,7 @@ Placed Frames can be fed with different modules. Current modules and their featu
 
 ## todo list
 
+* complete this wiki
 * Security upgrade
 * Barrel Module (don't want tiers on that)
 * I/O Module **(programming done)**
