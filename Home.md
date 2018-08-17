@@ -8,7 +8,11 @@ Placed Frames can be fed with different modules. Current modules and their featu
 ## todo list
 
 * complete this wiki
-* Security upgrade
+* Frame Upgrades - a frame can have up to 5? upgrades installed some modules might gain from them
+   * Security upgrade
+   * Range upgrade
+   * Speed upgrade
+   * blast resist
 * Barrel Module (don't want tiers on that)
 * I/O Module **(programming done)**
 * Tank tiers?
