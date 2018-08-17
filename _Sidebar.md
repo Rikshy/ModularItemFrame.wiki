@@ -8,7 +8,7 @@
   * Tier 1
     * [Item](https://github.com/Rikshy/ModularItemFrame/wiki/Item-Module)
     * [Crafting](https://github.com/Rikshy/ModularItemFrame/wiki/Crafting-Module)
-    * IO
+    * [I/O](https://github.com/Rikshy/ModularItemFrame/wiki/I-O-Module)
     * [Nullify](https://github.com/Rikshy/ModularItemFrame/wiki/Nullify-Module)
     * [Tank](https://github.com/Rikshy/ModularItemFrame/wiki/Tank-Module)
     * Barrel
