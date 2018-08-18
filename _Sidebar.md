@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/Rikshy/ModularItemFrame/wiki)
 * [The Frame](https://github.com/Rikshy/ModularItemFrame/wiki/The-Frame)
+  * Upgrades
 * [Screwdriver](https://github.com/Rikshy/ModularItemFrame/wiki/Screwdriver)
 
 **Modules**
