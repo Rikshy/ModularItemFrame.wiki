@@ -24,5 +24,5 @@
     * [Auto Crafter](https://github.com/Rikshy/ModularItemFrame/wiki/Auto-Crafting-Module)
     * [Teleporter](https://github.com/Rikshy/ModularItemFrame/wiki/Teleporter-Module)
     * [Item Teleporter](https://github.com/Rikshy/ModularItemFrame/wiki/Item-Teleport-Module)
-    * XP Vacuum
+    * [XP Vacuum](https://github.com/Rikshy/ModularItemFrame/wiki/XP--Vacuum-Module)
     * [Fluid Dispenser](https://github.com/Rikshy/ModularItemFrame/wiki/Fluid-Dispenser)
