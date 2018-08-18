@@ -22,7 +22,7 @@
     * Tank Plus
   * Tier 3
     * [Auto Crafter](https://github.com/Rikshy/ModularItemFrame/wiki/Auto-Crafting-Module)
-    * Teleporter
+    * [Teleporter](https://github.com/Rikshy/ModularItemFrame/wiki/Teleporter-Module)
     * Item Teleporter
     * XP Vacuum
     * Fluid Dropper
