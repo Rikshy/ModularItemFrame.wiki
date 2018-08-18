@@ -23,6 +23,6 @@
   * Tier 3
     * [Auto Crafter](https://github.com/Rikshy/ModularItemFrame/wiki/Auto-Crafting-Module)
     * [Teleporter](https://github.com/Rikshy/ModularItemFrame/wiki/Teleporter-Module)
-    * Item Teleporter
+    * [Item Teleporter](https://github.com/Rikshy/ModularItemFrame/wiki/Item-Teleport-Module)
     * XP Vacuum
     * Fluid Dropper
