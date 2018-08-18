@@ -15,7 +15,7 @@
     * Barrel
   * Tier 2
     * [Crafting Plus](https://github.com/Rikshy/ModularItemFrame/wiki/Crafting-Plus-Module)
-    * [Dropping](https://github.com/Rikshy/ModularItemFrame/wiki/Dropper-Module)
+    * [Dispenser](https://github.com/Rikshy/ModularItemFrame/wiki/Dropper-Module)
     * [XP](https://github.com/Rikshy/ModularItemFrame/wiki/XP-Module)
     * [Vacuum](https://github.com/Rikshy/ModularItemFrame/wiki/Vacuum-Module)
     * [Trash can](https://github.com/Rikshy/ModularItemFrame/wiki/Trash-Can-Module)
@@ -25,4 +25,4 @@
     * [Teleporter](https://github.com/Rikshy/ModularItemFrame/wiki/Teleporter-Module)
     * [Item Teleporter](https://github.com/Rikshy/ModularItemFrame/wiki/Item-Teleport-Module)
     * XP Vacuum
-    * Fluid Dropper
+    * Fluid Dispenser
