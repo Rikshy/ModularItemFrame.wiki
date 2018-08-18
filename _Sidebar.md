@@ -21,7 +21,7 @@
     * [Trash can](https://github.com/Rikshy/ModularItemFrame/wiki/Trash-Can-Module)
     * Tank Plus
   * Tier 3
-    * Auto Crafter
+    * [Auto Crafter](https://github.com/Rikshy/ModularItemFrame/wiki/Auto-Crafting-Module)
     * Teleporter
     * Item Teleporter
     * XP Vacuum
