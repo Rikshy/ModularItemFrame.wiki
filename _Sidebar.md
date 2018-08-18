@@ -25,4 +25,4 @@
     * [Teleporter](https://github.com/Rikshy/ModularItemFrame/wiki/Teleporter-Module)
     * [Item Teleporter](https://github.com/Rikshy/ModularItemFrame/wiki/Item-Teleport-Module)
     * XP Vacuum
-    * Fluid Dispenser
+    * [Fluid Dispenser](https://github.com/Rikshy/ModularItemFrame/wiki/Fluid-Dispenser)
