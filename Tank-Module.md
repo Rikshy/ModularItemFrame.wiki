@@ -17,6 +17,7 @@ Be aware: removing the module or destroying the frame while liquid is still pres
       * Output: fills attached tanks periodically
 
 **Config**:
-   * TankFrameCapacity = The Capacity of the tank module in mB [default=4000mB]
-   * TankTransferRate = how many mB/s the tank transfers in input/output mode [default=100]
-      * setting this to 0 will also disable mode cycling
+   * TankFrameCapacity = The Capacity of the tank module in buckets [default=4b]
+   * TankTransferRate = how many drops/s the tank transfers in input/output mode [default=162drops] (1620drops=1Bucket)
+      * setting this to 0 will also disable fluid transfer
+   * DropFluidOnTankRemove = Fluid will be spilled into the world flooding everything [dafault=false]
